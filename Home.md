@@ -1,5 +1,3 @@
-Welcome to the abdmt wiki!
-
 Welcome to the Ability-Based Design Mobile Toolkit (ABD-MT) Full Documentation! 
 
 # Table of Contents
