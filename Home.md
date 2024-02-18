@@ -1,6 +1,6 @@
 Welcome to the Ability-Based Design Mobile Toolkit (ABD-MT) Full Documentation! 
 
-# Table of Contents
+# Table of Contents 
 
 [0. Installation](https://github.com/abdmt-toolkit/abdmt/wiki/0.-Installation)
 
